@@ -127,7 +127,7 @@
 	Add the copied filters after these	コピーしたフィルターをこれらの後に追加
 	Add the fill as a swatch	塗りをスウォッチとして追加
 	Add the presets in a filter preset file (.json)	フィルタープリセットファイル（.json）内のプリセットを追加
-	Add the stroke colour as a swatch	線の色をスウォッチとして追加
+	Add the stroke colour as a swatch	線カラーをスウォッチとして追加
 	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	スウォッチファイル（.json）または GIMP パレット（.gpl）内のスウォッチを追加
 	Add to / remove from selection	選択範囲に追加 / 選択範囲から削除
 	Add to Applications Menu	アプリケーションメニューに追加
@@ -307,7 +307,7 @@
 	Back	戻る
 	Back to lines of text, where the text starts	テキスト行に戻り、テキストが始まる場所へ
 	Back to the default ({keys})	既定に戻す（{keys}）
-	Back to the document	文書に戻る
+	Back to the document	ドキュメントに戻る
 	Back to the stage as it is: centred, 100 %, no turn, no colour effect	ステージそのものに戻る: 中央、100 %、回転なし、カラー効果なし
 	Back to the stage as it is: centred, 100 %, no turn, no tint	ステージそのものに戻る: 中央、100 %、回転なし、色合いなし
 	Back to the straight path the X and Y curves trace	X カーブと Y カーブが描くまっすぐなパスに戻る
@@ -794,7 +794,7 @@
 	Drag to choose how many frames onion skin shows before and after the playhead	ドラッグして、オニオンスキンが再生ヘッドの前後に表示するフレーム数を選んでください
 	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	ドラッグして、オニオンスキンが表示するフレームを選んでください（固定: 再生ヘッドが動いても留まります）
 	Drag to dock the whole window; drag a tab to move one panel	ドラッグしてウィンドウ全体をドックします。タブをドラッグして 1 つのパネルを移動します
-	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	ドラッグして、幅がペンの筆圧とブラシの細さに追従する線を線の色で描きます。後で幅ツールで形作ってください。[ と ] でサイズが変わります。オプションでブラシとその筆圧カーブを設定します。
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	ドラッグして、幅がペンの筆圧とブラシの細さに追従する線を線カラーで描きます。後で幅ツールで形作ってください。[ と ] でサイズが変わります。オプションでブラシとその筆圧カーブを設定します。
 	Drag to draw a line. Shift snaps to 45°.	ドラッグして線を描きます。Shiftで45°刻みになります。
 	Drag to draw a rectangle whose corner radii stay editable in Properties after it is drawn. Shift draws a square, Alt draws from the centre.	ドラッグして、角の半径が描いた後もプロパティで編集できる矩形を描きます。Shift で正方形、Alt で中心から描きます。
 	Drag to draw a rectangle. Shift draws a square, Alt draws from the centre.	ドラッグして矩形を描きます。Shift で正方形、Alt で中心から描きます。
@@ -805,8 +805,8 @@
 	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	ドラッグしてフリーハンドで描きます。オプションバーでスムーズ、直線、インクを設定できます。
 	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	ドラッグして、オブジェクト描画オフで描いた線と塗りを消去します（描画オブジェクトとシンボルは保持されます）。[ と ] でサイズが変わります。オプションで形状と消去モードを設定し、蛇口ではクリックで塗りや線全体を削除します。ツールをダブルクリックしてステージ上のすべてを消去します。
 	Drag to move the tools; click for more	ドラッグしてツールを移動します。クリックでその他
-	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	ドラッグして、塗りの色で塗られたシェイプを描きます（クリックで点を描きます）。[ と ] でサイズが変わります。オプションでブラシ、その形状、筆圧、滑らかさ、描画モードを設定します。
-	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the shape, smoothing and paint mode.	ドラッグして、塗りの色で塗られたシェイプを描きます（クリックで点を描きます）。[ と ] でサイズが変わります。オプションでブラシ、形状、滑らかさ、描画モードを設定します。
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	ドラッグして、塗りカラーで塗られたシェイプを描きます（クリックで点を描きます）。[ と ] でサイズが変わります。オプションでブラシ、その形状、筆圧、滑らかさ、描画モードを設定します。
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the shape, smoothing and paint mode.	ドラッグして、塗りカラーで塗られたシェイプを描きます（クリックで点を描きます）。[ と ] でサイズが変わります。オプションでブラシ、形状、滑らかさ、描画モードを設定します。
 	Drag to pan the stage. Space works with any tool.	ドラッグしてステージをパンします。スペースキーはどのツールでも使えます。
 	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	ドラッグしたポイントと選択範囲は、10 ピクセル以内のポイント、線、塗りのエッジにスナップします（ツールの下の磁石）
 	Dragging selects frames. To move a keyframe, click it first, then drag it.	ドラッグでフレームを選択します。キーフレームを移動するには、まずクリックしてからドラッグしてください。
@@ -844,7 +844,7 @@
 	Each object's own point	各オブジェクト独自のポイント
 	Each selected object turns, scales and skews about the centre of its own box	選択した各オブジェクトは、独自のボックスの中心を基準に回転、拡大縮小、傾斜します
 	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	選択した各オブジェクトは、その場所で回転、拡大縮小、傾斜します。シンボルやグループは登録ポイントを基準に、その他は中心を基準にします
-	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	各ステップは塗りの色の帯で、外へ行くほど薄くなります。輪郭のない塗りで最もよく働きます。
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	各ステップは塗りカラーの帯で、外へ行くほど薄くなります。輪郭のない塗りで最もよく働きます。
 	Earlier	より早い
 	Earlier frames	より早いフレーム
 	early alpha	アーリーアルファ
@@ -865,7 +865,7 @@
 	Easing	イージング
 	Easing mode	イージングモード
 	Edit actions	アクションを編集
-	Edit Document	文書の編集
+	Edit Document	ドキュメントの編集
 	Edit Ease…	イーズを編集…
 	Edit Envelope — {name}	エンベロープを編集 — {name}
 	Edit Envelope: the volume of each channel over the sound's time	エンベロープを編集: サウンドの時間にわたる各チャンネルの音量
@@ -1033,7 +1033,7 @@
 	Fill Colour	塗りカラー
 	Fill colour	塗りカラー
 	Fill colour picker	塗りのカラーピッカー
-	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	塗りの色: クリックして色と透明度を選んでください。グラデーションの各ストップには独自のものがあります。
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	塗りカラー: クリックして色と透明度を選んでください。グラデーションの各ストップには独自のものがあります。
 	Fill on/off	塗り オン/オフ
 	Fill type: {kind}	塗りの種類: {kind}
 	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	塗り: クリックしてその色と透明度、またはグラデーションやビットマップ塗り
@@ -1047,7 +1047,7 @@
 	Filter fonts…	フォントを絞り込む…
 	Filter offset	フィルターのオフセット
 	Filter options	フィルターのオプション
-	Filter options: copy, paste, enable, disable, remove	フィルターのオプション: コピー、貼り付け、有効化、無効化、削除
+	Filter options: copy, paste, enable, disable, remove	フィルターのオプション: コピー、ペースト、有効化、無効化、削除
 	Filter preset file	フィルタープリセットファイル
 	Filter preset name	フィルタープリセット名
 	Filter Presets	フィルタープリセット
@@ -1115,7 +1115,7 @@
 	Frame shown	表示フレーム
 	Frame shown on the stage	ステージ上に表示されるフレーム
 	Frame step	フレームステップ
-	Frame to publish	公開するフレーム
+	Frame to publish	パブリッシュするフレーム
 	Frame view	フレームビュー
 	Frame view: frame width and row height	フレームビュー: フレームの幅と行の高さ
 	Frame zoom	フレームズーム
@@ -1374,7 +1374,7 @@
 	Keeps step with the timeline it is on (looping options below)	配置先のタイムラインに同期します（ループオプションは以下）
 	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Animate ドキュメントから保持: ActionScript 1.0 または 2.0 の変数で、ここでは実行されません
 	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	自動保存された作業を保持しました。ファイル › 自動保存ドキュメントを復元… で復元できます。
-	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	書かれたとおりドキュメントと一緒に保持されます。タイムラインを制御する ActionScript 3.0 は、ムービーテストと HTML キャンバス書き出しで実行されます。
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	書かれたとおりドキュメントと一緒に保持されます。タイムラインを制御する ActionScript 3.0 は、ムービープレビューと HTML キャンバス書き出しで実行されます。
 	Kept with the document, but outside the ActionScript 3.0 subset AniCraft runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	ドキュメントと一緒に保持されますが、AniCraft が実行する ActionScript 3.0 のサブセットの外（またはスクリプトを実行しないタイムライン上）です。出力の最初の行が理由を示し、アクションパネルが各問題をその場所に表示します。
 	Key	キー
 	Key column	キー列
@@ -1697,7 +1697,7 @@ left channel	L	L
 	No fill	塗りつぶしなし
 	No fill. Choose a type above to fill again.	塗りがありません。再び塗るには上で種類を選んでください。
 	No fonts found on this computer	このコンピューターにフォントが見つかりません
-	No format is on in Publish Settings: turn one on first.	公開設定で形式がオンになっていません。まず 1 つをオンにしてください。
+	No format is on in Publish Settings: turn one on first.	パブリッシュ設定で形式がオンになっていません。まず 1 つをオンにしてください。
 	no frame	フレームなし
 	No frame labels yet: name a keyframe in Properties › Label	まだフレームラベルがありません。プロパティ › ラベルでキーフレームに名前を付けてください
 	No frame-script plug-ins are installed (Commands › Install Plug-in…)	フレームスクリプトプラグインがインストールされていません（コマンド › プラグインをインストール…）
@@ -1903,13 +1903,13 @@ left channel	L	L
 	Past its ends the gradient keeps its end colours	端を過ぎるとグラデーションは端の色を保持します
 	Past its ends the gradient mirrors back and forth	端を過ぎるとグラデーションは前後に鏡映します
 	Past its ends the gradient starts again	端を過ぎるとグラデーションは再び始まります
-	Paste Ease	イーズを貼り付け
-	Paste Filters	フィルターを貼り付け
+	Paste Ease	イーズをペースト
+	Paste Filters	フィルターをペースト
 	Paste Frames	フレームをペースト
 	Paste in Center	中央にペースト
 	Paste in Place	同じ位置にペースト
-	Paste in Place on Multiple Frames	複数フレームで同じ位置に貼り付け
-@plural	Paste {n} Filter|Paste {n} Filters	{n} 件のフィルターを貼り付け
+	Paste in Place on Multiple Frames	複数フレームで同じ位置にペースト
+@plural	Paste {n} Filter|Paste {n} Filters	{n} 件のフィルターをペースト
 	Pasted image	貼り付けた画像
 @plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	{n} 件のキーフレームへ同じ位置に貼り付けました。取り消すには {undo} です。
 	Pasted the copied picture ({w} × {h} px) — {undo} to undo	コピーした画像（{w} × {h} px）を貼り付けました — 取り消すには {undo} です
@@ -1938,8 +1938,8 @@ left channel	L	L
 	Picked the linear gradient.	線形グラデーションを取得しました。
 	Picked the radial gradient.	放射グラデーションを取得しました。
 	Picked with the Eyedropper. It stays where it was on the stage (lock fill). Pick a colour to fill with a solid colour again.	スポイトで取得しました。ステージ上にあった場所に留まります（塗りをロック）。再び単色で塗るには色を選んでください。
-	Picked {color} into the fill colour.	{color} を塗りの色に取得しました。
-	Picked {color} into the stroke colour.	{color} を線の色に取得しました。
+	Picked {color} into the fill colour.	{color} を塗りカラーに取得しました。
+	Picked {color} into the stroke colour.	{color} を線カラーに取得しました。
 	Picked {colour} from the stage.	{colour} をステージから取得しました。
 	Picture size	画像サイズ
 	Pictures	画像
@@ -1972,7 +1972,7 @@ left channel	L	L
 	Play / Stop	再生 / 停止
 	play / stop	再生 / 停止
 	Play once	1回再生
-	Play Test Movie in a window of its own	ムービーテストを独自のウィンドウで再生
+	Play Test Movie in a window of its own	ムービープレビューを独自のウィンドウで再生
 	Play the sound	サウンドを再生
 	Play the sound with this envelope	このエンベロープでサウンドを再生
 	Playback	再生
@@ -2062,20 +2062,20 @@ left channel	L	L
 	Property keyframe	プロパティキーフレーム
 	Property stops	プロパティストップ
 	Property the sound drives	サウンドが駆動するプロパティ
-	Publish	公開
-@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	{n} 件の形式の後に公開をキャンセルしました
-	Publish report	公開レポート
-	Publish Settings	公開設定
-	Publish Settings…	公開設定…
-@plural	Publish the {n} format that is on|Publish the {n} formats that are on	オンになっている {n} 件の形式を公開
-	Publish {format}	{format} を公開
-	Published	公開済み
-@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	{n} 件の形式を公開しました（{files} ファイル）
-@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	{n} 件の形式を公開しました。{failed} 件が失敗しました。レポートが理由を示します。
-@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	{n} 件の形式を公開しました。{skipped} 件をスキップしました（レポートをご覧ください）
-	Publishing	公開中
-	Publishing is already running	公開は既に実行中です
-	Publishing is running	公開が実行中です
+	Publish	パブリッシュ
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	{n} 件の形式の後にパブリッシュをキャンセルしました
+	Publish report	パブリッシュレポート
+	Publish Settings	パブリッシュ設定
+	Publish Settings…	パブリッシュ設定…
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	オンになっている {n} 件の形式をパブリッシュ
+	Publish {format}	{format} をパブリッシュ
+	Published	パブリッシュ済み
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	{n} 件の形式をパブリッシュしました（{files} ファイル）
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	{n} 件の形式をパブリッシュしました。{failed} 件が失敗しました。レポートが理由を示します。
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	{n} 件の形式をパブリッシュしました。{skipped} 件をスキップしました（レポートをご覧ください）
+	Publishing	パブリッシュ中
+	Publishing is already running	パブリッシュは既に実行中です
+	Publishing is running	パブリッシュが実行中です
 	Punch	パンチ
 	Punctuation and space	句読点とスペース
 	Put every shortcut back to the defaults	すべてのショートカットを既定に戻します
@@ -2112,7 +2112,7 @@ right channel	R	R
 	Reads the themes folder again, so a file you changed shows at once.	テーマフォルダーを再び読み、変更したファイルがすぐに表示されるようにします。
 	Rebind All	すべてを再バインド
 	Rebind all points	すべてのポイントを再バインド
-	Recoloured the fill. {undo} to undo.	塗りの色を変更しました。取り消すには {undo} です。
+	Recoloured the fill. {undo} to undo.	塗りカラーを変更しました。取り消すには {undo} です。
 	Recover Autosaved Documents…	自動保存ドキュメントを復元…
 	Recover unsaved work	未保存の作業を復元
 	recovery folder	復旧フォルダー
@@ -2293,7 +2293,7 @@ right channel	R	R
 	Run the text along the path the other way, on its other side	テキストをパスの反対方向、その反対側で進める
 	Run “{name}”	「{name}」を実行
 	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	視聴者がフィールドのテキストを変更するたびに、フィールドがあるタイムラインで実行されます。スクリプトは addEventListener(Event.CHANGE, …) で同じイベントを受け取ります。
-	Runs in Test Movie and the HTML canvas export	ムービーテストと HTML キャンバス書き出しで実行されます
+	Runs in Test Movie and the HTML canvas export	ムービープレビューと HTML キャンバス書き出しで実行されます
 	Run…	実行…
 	Rust crates: licence inventory	Rust クレート: ライセンス一覧
 	Safety	安全性
@@ -2318,7 +2318,7 @@ right channel	R	R
 	Save Preset	プリセットを保存
 	Save Template	テンプレートを保存
 	Save the document first: files go beside it.	まずドキュメントを保存してください。ファイルはその隣に入ります。
-	Save the document first: Publish writes its files beside it.	まずドキュメントを保存してください。公開ではファイルをその隣に書きます。
+	Save the document first: Publish writes its files beside it.	まずドキュメントを保存してください。パブリッシュではファイルをその隣に書きます。
 	Save these settings as one of your brushes	これらの設定をあなたのブラシの 1 つとして保存
 	Save these swatches as a swatch file (.json) for other documents	これらのスウォッチを他のドキュメント用のスウォッチファイル（.json）として保存
 	Save Workspace	ワークスペースを保存
@@ -2587,7 +2587,7 @@ right channel	R	R
 @plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	トゥイーンを {n} フレームに伸ばし、そのキーを比例させました — 取り消すには {undo} です
 	Stroke cap	線の端
 	Stroke colour	線カラー
-	Stroke colour: click to pick the colour and how clear it is	線の色: クリックして色と透明度を選んでください
+	Stroke colour: click to pick the colour and how clear it is	線カラー: クリックして色と透明度を選んでください
 	Stroke join	線の結合
 	Stroke on/off	線のオン/オフ
 	Stroke Style	線のスタイル
@@ -2606,10 +2606,10 @@ right channel	R	R
 	Swap Bitmap	ビットマップを入れ替え
 	Swap Colours	カラーを入れ替え
 	Swap Symbol	シンボルを入れ替え
-	Swap the stroke and fill colours	線と塗りの色を入れ替え
+	Swap the stroke and fill colours	線カラーと塗りカラーを入れ替え
 	Swap…	入れ替え…
 	Swatch clicks set the fill: a colour or a gradient	スウォッチのクリックで塗りを設定します。色またはグラデーションです
-	Swatch clicks set the stroke colour (gradients still go to the fill)	スウォッチのクリックで線の色を設定します（グラデーションは塗りへ行きます）
+	Swatch clicks set the stroke colour (gradients still go to the fill)	スウォッチのクリックで線カラーを設定します（グラデーションは塗りへ行きます）
 	Swatch file	スウォッチファイル
 	Swatch file or GIMP palette	スウォッチファイルまたは GIMP パレット
 	Swatch name	スウォッチ名
@@ -2638,8 +2638,8 @@ right channel	R	R
 	Template category	テンプレートカテゴリ
 	Template deleted	テンプレートを削除しました
 	Template name	テンプレート名
-	Test Movie	ムービーテスト
-	Test Movie — {name}	ムービーテスト — {name}
+	Test Movie	ムービープレビュー
+	Test Movie — {name}	ムービープレビュー — {name}
 	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	ムービーをテストしてください（{key}）。その trace アクション、フレームスクリプトのログ、実行できなかったものがここに現れます。
 	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	ムービーをテストしてください。その trace アクション、フレームスクリプトのログ、実行できなかったものがここに現れます。
 	Text alignment	テキストの整列
@@ -2745,7 +2745,7 @@ right channel	R	R
 	The mask's fills reveal fully, whatever their colour or opacity	マスクの塗りは、その色や不透明度によらず完全に現します
 	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	マスクの不透明度が現します。透明へのグラデーションと薄れたシェイプが柔らかいエッジを与えます
 	The menu starts another AppImage: {path}	メニューは別の AppImage を起動します: {path}
-	The movie has no sounds yet, so Publish skips the audio.	ムービーにはまだサウンドがないため、公開ではオーディオをスキップします。
+	The movie has no sounds yet, so Publish skips the audio.	ムービーにはまだサウンドがないため、パブリッシュではオーディオをスキップします。
 	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	ムービーはステージ上のフレームが表示するものを表示します。深いレイヤー（ウィンドウ › レイヤーの深さ）は移動とズームが少なくなります。
 	The movie shows what the frame on the stage shows. Layer depth (in Frame, per layer) moves far layers less.	ムービーはステージ上のフレームが表示するものを表示します。レイヤーの深さ（フレーム内、レイヤーごと）は遠いレイヤーを少なく動かします。
 	The movie's sounds play in the page	ムービーのサウンドはページで再生されます
@@ -2932,7 +2932,7 @@ right channel	R	R
 	Turn {filter} on	{filter} をオンにする
 @plural	Turned {n} line into a fill. {undo} to undo.|Turned {n} lines into fills. {undo} to undo.	{n} 本の線を塗りに変えました。取り消すには {undo} です。
 	Turns a flattened tip (clockwise)	平らな先端を回します（時計回り）
-	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	選択した各線を、その輪郭の塗りに線の色で変え、シェイプが既に持つ塗りを保持します
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	選択した各線を、その輪郭の塗りに線カラーで変え、シェイプが既に持つ塗りを保持します
 	Turns the stroke into straight segments.	ストロークを直線のセグメントに変換します。
 	Tween	トゥイーン
 	Tween kind	トゥイーンの種類
@@ -3302,7 +3302,7 @@ right channel	R	R
 	{version} is available.	{version} が利用できます。
 @plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · 要素を {n} 件選択しました
 	{what}, {field}, {place}	{what}、{field}、{place}
-	“{id}” isn't installed here: Test Movie says so and plays on.	「{id}」はここにインストールされていません。ムービーテストがそう言って再生を続けます。
+	“{id}” isn't installed here: Test Movie says so and plays on.	「{id}」はここにインストールされていません。ムービープレビューがそう言って再生を続けます。
 	“{name}” is already open.	「{name}」は既に開いています。
 	… older steps freed (memory budget)	… 古いステップを解放しました（メモリ上限）
 @plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	変更した{n}個のショートカットを既定に戻しますか？
