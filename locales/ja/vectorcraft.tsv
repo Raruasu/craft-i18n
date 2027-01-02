@@ -2684,8 +2684,8 @@ swatch	Chocolate	チョコレート
 	Close Other Panels in Group	グループ内のほかのパネルを閉じる
 	Close Panel Group	パネルグループを閉じる
 	Close Path	パスを閉じる
+	Close paths when ends are within	端点が次の距離以内のときにパスを閉じる
 	Close Path:	パスを閉じる：
-	Close paths when ends are within:	端点が次の距離以内のとき、パスを閉じる：
 	Close Path…	パスを閉じる…
 	Close Tab Group	タブグループを閉じる
 	Close the circular ends of open profiles. Partial sweeps also close their cut sides.	開いたプロファイルの円形の端を閉じます。部分的な回転では切断面も閉じます。
@@ -3844,8 +3844,8 @@ digits	Devanagari	デーヴァナーガリー数字
 	Edit Points Only	ポイントのみ編集
 	Edit Points Only…	ポイントのみ編集…
 	Edit Print Preset	プリントプリセットを編集
+	Edit selected paths within	選択したパスを次の距離以内で編集
 	Edit Profile	プロファイルを編集
-	Edit selected paths within:	選択したパスを次の距離以内で編集：
 	Edit Selection	選択範囲を編集
 	Edit Selection…	選択範囲を編集…
 	Edit SVG Filter	SVG フィルターを編集
@@ -13155,6 +13155,7 @@ page-box	Crop	切り抜き
 	Ease In Out	イーズインアウト
 	Ease Out	イーズアウト
 	Ease Out In	イーズアウトイン
+	Edit selected paths	選択したパスを編集
 	Effect Gallery	エフェクトギャラリー
 	Effect Gallery Dialog	エフェクトギャラリーダイアログ
 	Effect Gallery…	エフェクトギャラリー…
@@ -13303,6 +13304,7 @@ page-box	Crop	切り抜き
 	Watercolor…	水彩…
 	Wide Blurry	ワイド (ぼかし)
 	Wide Sharp	ワイド (シャープ)
+	Within:	次の距離以内：
 axis	X Axis	X 軸
 axis	Y Axis	Y 軸
 @msg	{_1} is an exporter (File › Export › Export As…)	{_1} はエクスポーターです (ファイル › 書き出し › 別名で書き出し…)
